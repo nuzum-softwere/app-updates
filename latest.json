@@ -125,11 +125,11 @@
   },
   "aksaty": {
     "windows": {
-      "version": 1,
+      "version": 2,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/aksaty-windows-v1/default.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/aksaty-windows-v2/default.exe",
       "fileName": "اقساطي.exe",
-      "sha256": "84ee520b5eb6affd3c76326a0e9cfaa1e5ab70210a2753105c3408e91939ae7e"
+      "sha256": "f24741bf877a42d8476233915ea4fde902bcdf1d9a96186bd10cb1ee647c99fa"
     },
     "mobile": {
       "version": 1,
