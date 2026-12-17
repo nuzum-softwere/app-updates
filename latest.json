@@ -138,5 +138,14 @@
       "fileName": "اقساطي.apk",
       "sha256": "bf9696759792f5cdd7cf957aa2d833432d37533b5117fe69ce7a3233ec4d25c1"
     }
+  },
+  "dabchem": {
+    "mobile": {
+      "version": 1,
+      "notes": "",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/dabchem-mobile-v1/dabchem.apk",
+      "fileName": "dabchem.apk",
+      "sha256": "f967399d5c2953233afc7b9b8547f2257b42f071d5dfde4b4cb25de84d4557f9"
+    }
   }
 }
