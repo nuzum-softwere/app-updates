@@ -132,11 +132,11 @@
       "sha256": "2904812e74fa7bd2ff5b37d4980bc3ad25a2dca4a8a298bddf70492f0b5e03d1"
     },
     "mobile": {
-      "version": 2,
+      "version": 69,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/aksaty-mobile-v2/default.apk",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/aksaty-mobile-v69/default.apk",
       "fileName": "اقساطي.apk",
-      "sha256": "bf9696759792f5cdd7cf957aa2d833432d37533b5117fe69ce7a3233ec4d25c1"
+      "sha256": "e73443f712a9e629279534e82aa39b107bfa1d5d4d42007e9daae9f3c24df5f3"
     }
   },
   "dabchem": {
