@@ -141,11 +141,11 @@
   },
   "dabchem": {
     "mobile": {
-      "version": 4,
+      "version": 5,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/dabchem-mobile-v4/dabchem.apk",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/dabchem-mobile-v5/dabchem.apk",
       "fileName": "dabchem.apk",
-      "sha256": "8f64707a75293a81ebb482bb8212a5f327d2c040f935f81d1ba229083425c119"
+      "sha256": "dba905bc192604edf6609d53f8ede6ae50dfe301e83dedd22b9678b8d721e771"
     }
   }
 }
