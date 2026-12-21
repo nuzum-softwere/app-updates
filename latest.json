@@ -71,9 +71,10 @@
     },
     "mobile": {
       "version": 1,
-      "notes": "phonix- mobile",
+      "notes": "",
       "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-mobile-v1/phonix.apk",
-      "fileName": "phonix.apk"
+      "fileName": "phonix.apk",
+      "sha256": "7d1199f1e52d816180cb857f6cdee3c4ac2a8ede206ec73af4b2bc150d2ec523"
     }
   },
   "pharmactive": {
