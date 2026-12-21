@@ -63,10 +63,11 @@
   },
   "phonix": {
     "windows": {
-      "version": 2,
-      "notes": "phonix v1.0",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v2/phonix.exe",
-      "fileName": "phonix.exe"
+      "version": 3,
+      "notes": "",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v3/phonix.exe",
+      "fileName": "phonix.exe",
+      "sha256": "cadd0c8b675d85e24b8bf74a580a5fb1f9f97c938c461ddac9d4dc3204207db0"
     },
     "mobile": {
       "version": 1,
