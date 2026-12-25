@@ -40,11 +40,11 @@
       "sha256": "df5c8aa9a3d12a2534152eac8e8076a4a63346ee29361a1d0a74ba6d32d09999"
     },
     "windows": {
-      "version": 2,
+      "version": 3,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/electronics-windows-v2/electronics.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/electronics-windows-v3/electronics.exe",
       "fileName": "electronics.exe",
-      "sha256": "fe0b8425f329f7067412b219a97041009383acfbc6e0c3ea961f6c8711375165"
+      "sha256": "9eafc458b5e44c2a6ef855b8b165be3c65240454eaa025e21df2d04588d5263c"
     }
   },
   "agromaster": {
