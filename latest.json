@@ -33,11 +33,11 @@
   },
   "electronics": {
     "mobile": {
-      "version": 2,
+      "version": 3,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/electronics-mobile-v2/electronics.apk",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/electronics-mobile-v3/electronics.apk",
       "fileName": "electronics.apk",
-      "sha256": "df5c8aa9a3d12a2534152eac8e8076a4a63346ee29361a1d0a74ba6d32d09999"
+      "sha256": "9a37ec00738625aafdac145b58fe66b8120964c71229560acebbb9bc1867f4e8"
     },
     "windows": {
       "version": 3,
