@@ -65,18 +65,18 @@
   },
   "phonix": {
     "windows": {
-      "version": 7,
+      "version": 8,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v7/phonix.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v8/phonix.exe",
       "fileName": "phonix.exe",
-      "sha256": "a08313df5694a5c8eb20686ea6fec5ad0b308afa9483e01c508ca85fb184f8f1"
+      "sha256": "7ac39c0820183d27df40319a35b444024f5d333118b4e4e599e88aa1b3aee9ab"
     },
     "mobile": {
-      "version": 39,
+      "version": 38,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-mobile-v39/phonix.apk",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-mobile-v38/phonix.apk",
       "fileName": "phonix.apk",
-      "sha256": "13475826886a600f37df059f10091c4c0b9cdd042067c1f5fdb33912b98f13af"
+      "sha256": "f406cb65b972b7571e4d380d4d48e09ee8e50c97b14ac6e2c62181f10ac8edb9"
     }
   },
   "pharmactive": {
