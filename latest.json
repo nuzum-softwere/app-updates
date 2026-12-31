@@ -72,11 +72,11 @@
       "sha256": "7ac39c0820183d27df40319a35b444024f5d333118b4e4e599e88aa1b3aee9ab"
     },
     "mobile": {
-      "version": 38,
+      "version": 39,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-mobile-v38/phonix.apk",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-mobile-v39/phonix.apk",
       "fileName": "phonix.apk",
-      "sha256": "f406cb65b972b7571e4d380d4d48e09ee8e50c97b14ac6e2c62181f10ac8edb9"
+      "sha256": "13475826886a600f37df059f10091c4c0b9cdd042067c1f5fdb33912b98f13af"
     }
   },
   "pharmactive": {
