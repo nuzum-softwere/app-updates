@@ -65,9 +65,9 @@
   },
   "phonix": {
     "windows": {
-      "version": 5,
+      "version": 6,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v5/phonix.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v6/phonix.exe",
       "fileName": "phonix.exe",
       "sha256": "99e8f403a1b5523eed8443672eb3daeb3af7e452b156beaf3fba0301a82cd051"
     },
