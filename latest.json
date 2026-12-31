@@ -65,11 +65,12 @@
   },
   "phonix": {
     "windows": {
-      "version": 9,
+      "version": 10,
+      "build": 40,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v9/phonix.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v10/phonix.exe",
       "fileName": "phonix.exe",
-      "sha256": "7ac39c0820183d27df40319a35b444024f5d333118b4e4e599e88aa1b3aee9ab"
+      "sha256": "139ef29d50e2271ddd996282c91f85df02791c86c757152997d0f9523582136c"
     },
     "mobile": {
       "version": 39,
