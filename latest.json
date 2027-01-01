@@ -65,12 +65,12 @@
   },
   "phonix": {
     "windows": {
-      "version": 11,
-      "build": 41,
+      "version": 12,
+      "build": 42,
       "notes": "",
-      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v11/phonix.exe",
+      "url": "https://github.com/nuzum-softwere/app-updates/releases/download/phonix-windows-v12/phonix.exe",
       "fileName": "phonix.exe",
-      "sha256": "53c3d77ea333b42ae4f4eeb4406fbef085cb206fcfdbe62cd9640ba16d6c0fb4"
+      "sha256": "7bb531def74dfc6004bee3dc0c6c90f89a5ecc379a3eb7a9a79bc3f1bb3e349d"
     },
     "mobile": {
       "version": 39,
